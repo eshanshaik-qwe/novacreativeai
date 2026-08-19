@@ -2,7 +2,7 @@ export const businessInfo = {
   name: 'NOVA CREATIVE',
   tagline: 'Crafting Visual Identities That Resonate',
   description: 'A premium graphic design studio transforming brands through strategic design, bold creativity, and meticulous craftsmanship.',
-  email: 'hello_novacreative@mail.com',
+  email: 'hello_novacreative@gmail.com',
   phone: '+91 9291261143',
   address: 'Cheeriyal Village, Near Post Office, Keesara Mandal, Hyderabad, Telangana 501301',
   whatsapp: '+91 9291261143',
